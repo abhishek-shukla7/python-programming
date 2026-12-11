@@ -1,6 +1,7 @@
 # Write a program that prints your name, degree, college, and career goal on separate lines.
 
 from concurrent.futures.process import _ExecutorManagerThread
+from xml.dom.expatbuilder import theDOMImplementation
 
 
 name="Abhishek"
@@ -140,15 +141,30 @@ print("\n")
 
 Input marks in five subjects and calculate their average. '''
 
-s=int(input("enter the first number"))
-d=int(input("enter the second number"))
-f=int(input("Enter the last number"))
-g=int(input("enter the 4 the number"))
-h=int(input("enter the 5 the number"))
+# s=int(input("enter the first number"))
+# d=int(input("enter the second number"))
+# f=int(input("Enter the last number"))
+# g=int(input("enter the 4 the number"))
+# h=int(input("enter the 5 the number"))
 
-total=s+d+f+g+h
+# total=s+d+f+g+h
 
-avg=total/5
-print("avg of 5 subject marks is :" ,avg)
+# avg=total/5
+# print("avg of 5 subject marks is :" ,avg)
+
+# Q15. Formatted output
+
+# Input a product name and price. Print: Product: Laptop | Price: ₹50000 using f-strings.
+
+# pro_name=input("Enter the product name: ")
+# price=int(input(" Enter the price: "))
+
+# print(f"Product: ",pro_name,"| price: ",price)
+
+
+ram=input("Enter your number :" )
+
+print(type(ram))
+
 
 
